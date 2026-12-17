@@ -1,67 +1,54 @@
+<img src="assets/hero.svg" width="100%" alt="Pixel-art title screen: PRATHAMESH CHAVAN — full-stack, game dev, ML. Press start." />
 
-<!--
-**Prathamesh-Chavan-232/Prathamesh-Chavan-232** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
+<img src="assets/h-player.svg" width="100%" alt="Player select" />
 
-<img alt="GitHub followers" src="https://img.shields.io/github/followers/Prathamesh-Chavan-232?style=social"> &nbsp;&nbsp; <img alt="GitHub User's stars" src="https://img.shields.io/github/stars/Prathamesh-Chavan-232?style=social"> &nbsp;&nbsp;<img src="https://komarev.com/ghpvc/?username=prathamesh-chavan-232&label=Profile%20views&color=0e75b6&style=flat" alt="prathamesh-chavan-232" />
-<h1>Hey there, I'm Prathamesh Chavan 👋</h1>
+<img src="assets/player.svg" width="100%" alt="Player card. Class: full-stack engineer. Main: TypeScript / Go / Python. Side: Unity / C# / C++. Setup: Fedora + Neovim + tmux. Quest: dev tools and small games." />
 
-- I’m currently working on **Full stack development**
+I build web products end to end, mostly in **TypeScript, Go and Python**, and make small games on the side. Lately: UI tooling that writes code you actually own, deterministic ML over generative hype, and a Linux setup I keep [rebuilding](https://github.com/Prathamesh-Chavan-232/dotfiles).
 
-- I’m currently learning **Cloud, Cloudops & Devops**
+<img src="assets/h-quests.svg" width="100%" alt="Quest log" />
 
-- I’m looking for help with **Open source contribution**
+| Quest | Objective | Party | Status |
+|---|---|---|---|
+| **[Demystify UI](https://github.com/Prathamesh-Chavan-232/demystify-ui)** | Point it at the UI library you already use and it generates a coherent, contrast-checked design system, plus an honest report of what didn't translate. | Go · TypeScript | Planning |
+| **[Canvas UI](https://github.com/Prathamesh-Chavan-232/canvas-ui)** | A visual site builder where every drag, drop and prop edit is written straight back to your React source. | React · TypeScript | Building |
+| **[Nutriboom](https://github.com/Prathamesh-Chavan-232/nutriboom)** | Health tracking on NestJS microservices with an Expo app, heading for a dockerized cloud deploy. | NestJS · Prisma · Expo | Building |
+| **Combat racer** | An original combat-racing game: toon-shaded roads, sprite riders, fists at full throttle. | Unity 6 · C# | Private, early |
+| **Shade matcher** | Colour recommendations scored in CIELAB space, fed by a Playwright crawler. | Python · Playwright | Private |
 
-<!-- <img align="left" src="https://i.redd.it/h7dae4o0uk461.jpg" alt="Bakaguya made by レヴィノス (https://www.pixiv.net/en/artworks/80962527)" width="260" /> 
--->
+<img src="assets/h-inventory.svg" width="100%" alt="Inventory" />
 
-```zsh
-> neofetch
-```
-```csharp
-Prathamesh-Chavan-232@github
-----------------------------------
-OS: Endeavour OS x86_64
-Shell: zsh
-Uptime: 22 years
-Pronouns: He/Him
-Location: Pune,Maharastra
-Activities: Programming, Gaming, Football, Running, Sketching
-Commits: 2K+
-Stars: 9
-```
-<br>
-<h2 align="left">Connect with me:</h2>
-<p align="left">
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=prathamesh.chavanpsc2018@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="GMAIL AT prathamesh.chavanpsc2018@gmail.com"/></a>
-<a href="https://www.linkedin.com/in/prathamesh-chavan-751559204/" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linked in - prathamesh-chavan-751559204/"/></a>
-<a href="https://twitter.com/Prathamesh_232" target="blank"><img align="center" src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white" alt="Twitter - Prathamesh_232"/></a>
+<img src="assets/inventory.svg" width="100%" alt="Languages: TypeScript, JavaScript, Go, Python, C++, C#, Dart, Lua, SQL. Frontend: React, Next.js, Tailwind, Astro, Vite, Canvas API. Mobile: React Native, Expo, Flutter. Backend: Node.js, NestJS, Express, Django, Celery, Prisma. Data: Postgres, pgvector, Redis, MongoDB, MySQL, Firebase. DevOps: Docker, GitHub Actions, Turborepo, pnpm, Azure. ML/AI: NumPy, pandas, Jupyter, Playwright, LLM agents. Game dev: Unity 6, Unreal 5, pixel art. Tools: Neovim, tmux, zsh, git, Fedora, WezTerm." />
+
+<img src="assets/h-side.svg" width="100%" alt="Side quests" />
+
+| Cartridge | What it does |
+|---|---|
+| [**samurai-strike**](https://github.com/Prathamesh-Chavan-232/samurai-strike) | A pixel-art fighting game for the browser, in TypeScript |
+| [**chessreview**](https://github.com/Prathamesh-Chavan-232/chessreview) | Pulls my Chess.com / Lichess games, runs Stockfish locally, prints short reports |
+| [**dotfiles**](https://github.com/Prathamesh-Chavan-232/dotfiles) | Fedora setup: Neovim on `vim.pack`, tmux, zsh, a stow-based installer |
+| [**smart_cane**](https://github.com/Prathamesh-Chavan-232/smart_cane) | *Netra Sahayak*: an IoT cane and Flutter app for visually impaired users |
+| [**problem-solving**](https://github.com/Prathamesh-Chavan-232/problem-solving) · [**advent-of-code**](https://github.com/Prathamesh-Chavan-232/advent-of-code) | Contest and practice solutions in C++ and TypeScript |
+
+<img src="assets/h-hiscores.svg" width="100%" alt="Hi-scores" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Prathamesh-Chavan-232/Prathamesh-Chavan-232/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Prathamesh-Chavan-232/Prathamesh-Chavan-232/output/snake-light.svg" width="100%" alt="A snake eating my contribution graph" />
+</picture>
+
+<img src="assets/h-save.svg" width="100%" alt="Save points" />
+
+<p>
+  <a href="mailto:prathamesh.chavanpsc2018@gmail.com"><img src="https://img.shields.io/badge/EMAIL-1e1b38?style=for-the-badge&logo=gmail&logoColor=ff6b6b" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/prathamesh-chavan-751559204/"><img src="https://img.shields.io/badge/LINKEDIN-1e1b38?style=for-the-badge&logo=linkedin&logoColor=29adff" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/Prathamesh_232"><img src="https://img.shields.io/badge/X-1e1b38?style=for-the-badge&logo=x&logoColor=fff1e8" alt="X" /></a>
+  <a href="https://leetcode.com/user2134Bv/"><img src="https://img.shields.io/badge/LEETCODE-1e1b38?style=for-the-badge&logo=leetcode&logoColor=ffa300" alt="LeetCode" /></a>
+  <a href="https://codepen.io/Falcon_codes"><img src="https://img.shields.io/badge/CODEPEN-1e1b38?style=for-the-badge&logo=codepen&logoColor=6cc644" alt="CodePen" /></a>
 </p>
-<div align = "left">
-<h2>Languages and Tools:</h2>
-<h5>Frontend development tools:</h5>
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="html5"/> </a>
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="css3"/> </a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="javascript"/> </a>  
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="react"/>  
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="react"/>
-<br/>
-<h5>Backend development tools:</h5> 
-<a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="NodeJs"/></a> 
-<a href="https://expressjs.com/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="expressJs"/> </a>
-<a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white" alt="firebase"/> </a>
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongoDB&logoColor=white" alt="firebase"/> </a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="firebase"/> </a>  
-<h5>App development tools:</h5>
-<a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="flutter"/> </a>
-<h5>General purpose languages:</h5>
-<a href="https://isocpp.org/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="c++"/> </a>
-<a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="java"/> </a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=darkgreen" alt="python3"/> </a>
-<h5>Game Development tools:</h5>
-<a href="https://www.unrealengine.com/en-US" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine 5"/> </a>
-<h2>Coding Platform Profiles<h2>
-<!-- <a href="https://codeforces.com/profile/falcon_codes" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Codeforces-445f9d?style=for-the-badge&logo=Codeforces&logoColor=white" alt="codeforces - falcon_codes"/> </a> -->
-<a href="https://leetcode.com/user2134Bv/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06" alt="leetcode - user2134Bv"/> </a>
-<a href="https://codepen.io/Falcon_codes" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)" alt="leetcode - user2134Bv"/> </a>
-</div>
+
+<img src="assets/footer.svg" width="100%" alt="Thanks for playing. Continue?" />
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=prathamesh-chavan-232&label=PLAYERS%20JOINED&color=e8453c&style=for-the-badge" alt="Profile views" /></p>
+
+<!-- Pixel art is generated: edit assets/gen/build.py, then run `python3 assets/gen/build.py`. -->
