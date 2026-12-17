@@ -231,3 +231,76 @@ def to_png(cv, path, scale=None):
     hdr = struct.pack(">IIBBBBB", cv.w * s, cv.h * s, 8, 6, 0, 0, 0)
     with open(path, "wb") as f:
         f.write(b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", hdr) + chunk(b"IDAT", zlib.compress(bytes(raw), 9)) + chunk(b"IEND", b""))
+
+
+# --- shading helpers ------------------------------------------------------------
+BAYER = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]]
+
+
+def vgrad(cv, x0, y0, w, h, stops):
+    """Vertical gradient through `stops`, ordered-dithered (4x4 Bayer)."""
+    n = len(stops) - 1
+    for y in range(y0, y0 + h):
+        t = (y - y0) / max(1, h - 1) * n
+        i = min(int(t), n - 1)
+        f = t - i
+        for x in range(x0, x0 + w):
+            cv.px(x, y, stops[i + 1] if f * 16 > BAYER[y % 4][x % 4] + .5 else stops[i])
+
+
+# chunky 8x8 display glyphs (2px stems) for the title logo
+BIG = {
+    "P": ["#######.", "##....##", "##....##", "##....##", "#######.", "##......", "##......", "##......"],
+    "R": ["#######.", "##....##", "##....##", "#######.", "##..##..", "##...##.", "##....##", "##....##"],
+    "A": ["..####..", ".##..##.", "##....##", "##....##", "########", "##....##", "##....##", "##....##"],
+    "T": ["########", "########", "...##...", "...##...", "...##...", "...##...", "...##...", "...##..."],
+    "H": ["##....##", "##....##", "##....##", "########", "########", "##....##", "##....##", "##....##"],
+    "M": ["##....##", "###..###", "########", "##.##.##", "##....##", "##....##", "##....##", "##....##"],
+    "E": ["########", "##......", "##......", "######..", "##......", "##......", "##......", "########"],
+    "S": [".######.", "##....##", "##......", ".######.", "......##", "......##", "##....##", ".######."],
+    "C": [".######.", "##....##", "##......", "##......", "##......", "##......", "##....##", ".######."],
+    "V": ["##....##", "##....##", "##....##", "##....##", ".##..##.", ".##..##.", "..####..", "...##..."],
+    "N": ["##....##", "###...##", "####..##", "##.##.##", "##..####", "##...###", "##....##", "##....##"],
+    " ": ["........"] * 8,
+}
+
+
+def text_mask(s, size=1, bold=True, big=False, track=1):
+    """Set of (x, y) pixels for a string. bold = 5x7 glyphs thickened sideways."""
+    m, cx = set(), 0
+    for t in tokens(s):
+        g = BIG[t] if big else FONT.get(t, FONT["?"])
+        gw = len(g[0]) + (1 if bold and not big else 0)
+        for j, row in enumerate(g):
+            for i, ch in enumerate(row):
+                if ch == "#":
+                    for k in ((0, 1) if bold and not big else (0,)):
+                        for a in range(size):
+                            for b in range(size):
+                                m.add((cx + (i + k) * size + a, j * size + b))
+        cx += (gw + track) * size
+    return m
+
+
+def mask_w(m):
+    return max(x for x, _ in m) + 1 if m else 0
+
+
+def dilate(m):
+    return {(x + dx, y + dy) for x, y in m for dx in (-1, 0, 1) for dy in (-1, 0, 1)}
+
+
+def fancy(cv, m, x, y, fill, outline="#1a1c2c", shadow=None, sd=2, hi=None):
+    """Draw a mask with gradient fill (list of colours top->bottom), outline, drop shadow."""
+    h = max(yy for _, yy in m) + 1
+    if shadow:
+        for px, py in dilate(m):
+            for k in range(1, sd + 1):
+                cv.px(x + px + k, y + py + k, shadow)
+    for px, py in dilate(m):
+        cv.px(x + px, y + py, outline)
+    for px, py in m:
+        c = fill[min(len(fill) - 1, py * len(fill) // h)]
+        if hi and (px, py - 1) not in m:
+            c = hi
+        cv.px(x + px, y + py, c)
