@@ -8,7 +8,7 @@ I build web products end to end, mostly in **TypeScript, Go and Python**, and ma
 |---|---|---|
 | [**Demystify UI**](https://github.com/Prathamesh-Chavan-232/demystify-ui) | Point it at the UI library you already use; get a coherent, contrast-checked design system and an honest report of what didn't translate. | Go, TypeScript |
 | [**Canvas UI**](https://github.com/Prathamesh-Chavan-232/canvas-ui) | A visual site builder where every drag, drop and prop edit is written straight back to your React source. | React, TypeScript |
-| [**Nutriboom**](https://github.com/Prathamesh-Chavan-232/nutriboom) | Health tracking on NestJS microservices, with an Expo app, dockerized and deployed. | NestJS, Prisma, Expo |
+| [**Nutriboom**](https://github.com/Prathamesh-Chavan-232/nutriboom) | Health tracking on NestJS microservices, with an Expo app. Working towards a dockerized cloud deploy. | NestJS, Prisma, Expo |
 | Combat racer | An original combat-racing game. Early, private. | Unity 6, C# |
 | Shade matcher | Colour recommendations scored in CIELAB space, fed by a Playwright crawler. Private. | Python |
 
