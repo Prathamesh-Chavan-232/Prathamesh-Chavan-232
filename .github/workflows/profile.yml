@@ -1,8 +1,12 @@
-name: snake
+name: profile
 
+# Hourly: redraw the live hero (sky follows IST, bubble shows the last pushed repo)
+# and the contribution snake. Both go to the `output` branch in ONE push: the
+# pages action replaces that branch's contents, so two workflows would clobber
+# each other's files.
 on:
   schedule:
-    - cron: "0 0 * * *"   # daily
+    - cron: "30 * * * *"   # :30 lines up with IST (UTC+5:30) hour boundaries
   workflow_dispatch:
   push:
     branches: [main]
@@ -10,15 +14,26 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-output
+  cancel-in-progress: true
+
 jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v5
+
+      # before snk: its container runs as root and would own dist/
+      - name: Live hero
+        run: python3 assets/gen/build.py --hero dist/hero.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          # colours match the pixel art (sunset palette)
           outputs: |
             dist/snake-light.svg?color_snake=#e8453c&color_dots=#ebedf0,#ffd08a,#ff9a6b,#e0607e,#5a2d7a
             dist/snake-dark.svg?palette=github-dark&color_snake=#ffe066&color_dots=#161b22,#2e1f5e,#5a2d7a,#9c3f86,#ffb233

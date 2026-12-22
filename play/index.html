@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <title>Prathamesh Chavan: press start</title>
+  <meta name="description" content="A tiny playable level: walk through my projects." />
+  <style>
+    :root { color-scheme: dark; }
+    html, body { margin: 0; height: 100%; background: #12101f; color: #a7a3c9;
+      font: 14px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
+    main { min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; }
+    canvas { image-rendering: pixelated; width: min(100vw, 960px, calc((100vh - 120px) * 16 / 9));
+      aspect-ratio: 16 / 9; background: #1a1c2c; outline: none; }
+    .pad { display: none; gap: 12px; }
+    .pad button { width: 64px; height: 56px; border: 2px solid #3b3768; border-radius: 6px;
+      background: #1e1b38; color: #fff1e8; font: inherit; font-size: 20px; touch-action: none; user-select: none; }
+    .pad .jump { margin-left: 32px; }
+    @media (pointer: coarse) { .pad { display: flex; } .keys { display: none; } }
+    a { color: #ffb233; }
+    footer { font-size: 12px; text-align: center; padding: 0 12px; }
+  </style>
+</head>
+<body>
+<main>
+  <canvas id="game" tabindex="0" aria-label="Side-scrolling level. Signs describe my projects; the same list is linked below."></canvas>
+  <div class="pad" aria-hidden="true">
+    <button data-key="left">◀</button><button data-key="right">▶</button>
+    <button data-key="jump" class="jump">A</button><button data-key="open">↗</button>
+  </div>
+  <footer>
+    <span class="keys">← → / A D move · Space jump · Enter opens a sign · </span>
+    Rather read? <a href="https://github.com/Prathamesh-Chavan-232">The plain profile</a>
+  </footer>
+  <noscript>This level needs JavaScript. <a href="https://github.com/Prathamesh-Chavan-232">Here's the plain profile.</a></noscript>
+</main>
+<script type="module" src="game.js"></script>
+</body>
+</html>
